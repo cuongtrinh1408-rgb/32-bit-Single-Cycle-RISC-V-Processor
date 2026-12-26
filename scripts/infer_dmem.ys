@@ -1,0 +1,9 @@
+# Run from the project root. Stop before generic flip-flop mapping.
+read_verilog tb/mem_access.v tb/dmem.v
+synth -top dmem -flatten -run :fine
+check -assert
+stat
+select -assert-count 1 t:$mem_v2
+select -assert-count 1 t:$mem_v2 r:SIZE=256 %i r:WIDTH=32 %i r:RD_PORTS=1 %i r:WR_PORTS=1 %i r:RD_CLK_ENABLE=1'b0 %i r:WR_CLK_ENABLE=1'b1 %i
+write_json sim/dmem.json
+log PASS | dmem | 256 x 32 bits | 1 async read | 1 clocked write

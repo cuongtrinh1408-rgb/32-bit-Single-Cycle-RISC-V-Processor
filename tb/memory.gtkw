@@ -1,0 +1,30 @@
+[timestart] 0
+*-15.250000 64000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_rv32_core.
+[sst_expanded] 0
+[signals_width] 227
+@28
+tb_rv32_core.clk
+@22
+tb_rv32_core.pc[31:0]
+tb_rv32_core.instr[31:0]
+@28
+tb_rv32_core.dmem_we
+tb_rv32_core.dmem_re
+@22
+tb_rv32_core.dmem_addr[31:0]
+tb_rv32_core.dmem_wdata[31:0]
+tb_rv32_core.dmem_rdata[31:0]
+tb_rv32_core.word255[31:0]
+tb_rv32_core.word0[31:0]
+tb_rv32_core.x3[31:0]
+tb_rv32_core.x4[31:0]
+tb_rv32_core.x5[31:0]
+@28
+tb_rv32_core.take_branch
+@22
+tb_rv32_core.instr0[31:0]
+@28
+tb_rv32_core.imem_fault
+tb_rv32_core.dmem_fault
+tb_rv32_core.illegal

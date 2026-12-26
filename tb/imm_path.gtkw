@@ -1,0 +1,26 @@
+[timestart] 0
+*-14.500000 45000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_imm_path.
+[sst_expanded] 0
+[signals_width] 245
+@28
+tb_imm_path.clk
+@22
+tb_imm_path.pc[31:0]
+tb_imm_path.instr[31:0]
+@28
+tb_imm_path.imm_sel[1:0]
+@22
+tb_imm_path.imm[31:0]
+@28
+tb_imm_path.use_imm
+@22
+tb_imm_path.rdata1[31:0]
+tb_imm_path.rdata2[31:0]
+tb_imm_path.alu_b[31:0]
+tb_imm_path.result[31:0]
+@28
+tb_imm_path.zero
+tb_imm_path.we
+@22
+tb_imm_path.target[31:0]

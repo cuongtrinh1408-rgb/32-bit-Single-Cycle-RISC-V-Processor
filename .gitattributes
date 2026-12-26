@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.v linguist-language=Verilog
+*.gtkw text
+*.hex text
+*.svg text
+*.drawio text

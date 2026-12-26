@@ -1,0 +1,32 @@
+[timestart] 0
+*-15.250000 54000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_verify.
+[sst_expanded] 0
+[signals_width] 227
+@28
+tb_verify.clk
+@22
+tb_verify.pc[31:0]
+tb_verify.instr[31:0]
+tb_verify.x1[31:0]
+tb_verify.x2[31:0]
+tb_verify.x3[31:0]
+tb_verify.x4[31:0]
+@28
+tb_verify.take_branch
+@22
+tb_verify.pc_next[31:0]
+@28
+tb_verify.dmem_we
+@22
+tb_verify.dmem_wdata[31:0]
+tb_verify.word0[31:0]
+@28
+tb_verify.dmem_re
+@22
+tb_verify.dmem_rdata[31:0]
+tb_verify.x5[31:0]
+@28
+tb_verify.illegal
+tb_verify.imem_fault
+tb_verify.dmem_fault

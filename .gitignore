@@ -1,0 +1,23 @@
+# Build, simulation and local reports
+/sim/
+/obj_dir/
+*.vcd
+*.fst
+*.vvp
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+
+# WSL imports, local editor state and archives
+*:Zone.Identifier
+*:Zone.Identifier:*
+*.Zone.Identifier
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.zip
+.env
+.env.*

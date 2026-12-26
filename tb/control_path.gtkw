@@ -1,0 +1,29 @@
+[timestart] 0
+*-15.250000 45000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_control_path.
+[sst_expanded] 0
+[signals_width] 230
+@28
+tb_control_path.clk
+@22
+tb_control_path.pc[31:0]
+tb_control_path.instr[31:0]
+@28
+tb_control_path.alu_op[3:0]
+tb_control_path.imm_sel[1:0]
+tb_control_path.branch[1:0]
+tb_control_path.alu_src_imm
+tb_control_path.reg_write
+tb_control_path.mem_read
+tb_control_path.mem_write
+tb_control_path.illegal
+@22
+tb_control_path.imm[31:0]
+tb_control_path.result[31:0]
+@28
+tb_control_path.zero
+tb_control_path.take_branch
+@22
+tb_control_path.pc_next[31:0]
+tb_control_path.data_word[31:0]
+tb_control_path.wb_data[31:0]

@@ -1,0 +1,22 @@
+[timestart] 35000
+*-14.500000 54000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_pc_path.
+[sst_expanded] 0
+[signals_width] 227
+@28
+tb_pc_path.clk
+tb_pc_path.rst
+@22
+tb_pc_path.pc[31:0]
+tb_pc_path.pc_next[31:0]
+tb_pc_path.instr[31:0]
+tb_pc_path.rdata1[31:0]
+tb_pc_path.imm[31:0]
+@28
+tb_pc_path.branch[1:0]
+tb_pc_path.zero
+tb_pc_path.take_branch
+tb_pc_path.illegal
+tb_pc_path.rf_we
+@22
+tb_pc_path.result[31:0]

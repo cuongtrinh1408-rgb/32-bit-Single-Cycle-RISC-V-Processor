@@ -1,0 +1,23 @@
+[timestart] 0
+*-14.000000 25000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_regfile_alu.
+[sst_expanded] 0
+[signals_width] 230
+@28
+tb_regfile_alu.clk
+tb_regfile_alu.we
+tb_regfile_alu.seed
+@24
+tb_regfile_alu.rs1[4:0]
+tb_regfile_alu.rs2[4:0]
+@22
+tb_regfile_alu.rdata1[31:0]
+tb_regfile_alu.rdata2[31:0]
+tb_regfile_alu.alu_op[3:0]
+tb_regfile_alu.result[31:0]
+@28
+tb_regfile_alu.zero
+@24
+tb_regfile_alu.rd[4:0]
+@22
+tb_regfile_alu.wdata[31:0]

@@ -1,0 +1,27 @@
+[timestart] 260000
+*-14.700000 334000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_core_sum.
+[sst_expanded] 0
+[signals_width] 227
+@28
+tb_core_sum.clk
+tb_core_sum.rst
+@22
+tb_core_sum.pc[31:0]
+tb_core_sum.instr[31:0]
+tb_core_sum.x1[31:0]
+tb_core_sum.x2[31:0]
+@28
+tb_core_sum.take_branch
+@22
+tb_core_sum.pc_next[31:0]
+@28
+tb_core_sum.rf_we
+tb_core_sum.dmem_re
+tb_core_sum.dmem_we
+@22
+tb_core_sum.dmem_addr[31:0]
+tb_core_sum.dmem_wdata[31:0]
+tb_core_sum.word0[31:0]
+@28
+tb_core_sum.illegal
